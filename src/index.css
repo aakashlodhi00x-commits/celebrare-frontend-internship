@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Agar Tailwind v4 install hai toh sirf upar wali line kaafi hai. 
+   Lekin agar tum safe rehna chahte ho toh ye niche wali basics add kar sakte ho: */
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
